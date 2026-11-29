@@ -1,0 +1,30 @@
+---
+layout: default
+title: Blog
+---
+
+<h1>All Posts</h1>
+
+<!-- Loop through the list of articles on the current page -->
+{% for post in paginator.posts %}
+  <article>
+    <h2><a href="{{ post.url | relative_url }}">{{ post.title }}</a></h2>
+    <p>{{ post.date | date_to_string }}</p>
+    {% if post.excerpt %}
+      <p>{{ post.excerpt | strip_html | truncatewords: 30 }}</p>
+    {% endif %}
+  </article>
+{% endfor %}
+
+<!-- Pagination Navigation -->
+<div class="pagination">
+  {% if paginator.previous_page %}
+    <a href="{{ paginator.previous_page_path | relative_url }}">« Previous</a>
+  {% endif %}
+
+  <span>Page {{ paginator.page }} of {{ paginator.total_pages }}</span>
+
+  {% if paginator.next_page %}
+    <a href="{{ paginator.next_page_path | relative_url }}">Next »</a>
+  {% endif %}
+</div>
