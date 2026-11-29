@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>{{ page.title }}</title>
+  <!-- Link to your main stylesheet -->
+  <link rel="stylesheet" href="/assets/css/style.css">
+</head>
+<body>
+  <!-- Site-wide Navigation -->
+  <nav>
+    <a href="/">Home</a>
+    <a href="/blog/">Blog</a>
+  </nav>
+
+  <!-- Main Content Area -->
+  <section>
+    <!-- The specific page content gets injected here -->
+    {{ content }}
+  </section>
+
+  <!-- Site-wide Footer -->
+  <footer>
+    <p>&copy; {{ site.time | date: '%Y' }} Your Name</p>
+  </footer>
+</body>
+</html>
