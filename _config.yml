@@ -2,3 +2,11 @@ theme: jekyll-theme-dinky
 title: "James' Website"
 description: What are you doing here
 
+# Enable pagination plugin (required for Jekyll 3 and above)
+plugins: [jekyll-paginate]
+
+# Set the number of articles per page
+paginate: 5
+
+# Set pagination path, for example page 2 will become /blog/page2/
+paginate_path: "/blog/page:num/"
