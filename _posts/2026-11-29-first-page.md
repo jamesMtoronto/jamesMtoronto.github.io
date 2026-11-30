@@ -6,6 +6,8 @@ categories: blog
 
 This is the text description that will be in the index directory
 
+<!--more-->
+
 This page is just a test example for me to try out the blog format
 
 Doing all of this in Github pages is likely horrendously inefficient compared to using some other blog website especially when I'm not overly familiar with github anyways (I dont even know if this line is just going to runoff forever or be properly formatted into a paragraph for example) but whatever. Kind of annoying to update but self inflicted would etc etc.
