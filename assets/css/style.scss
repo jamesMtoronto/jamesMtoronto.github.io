@@ -21,6 +21,12 @@
   color: #222;
 }
 
+/* trying to fix the floating header */
+
+section {
+  overflow: hidden;   /* or: clear: both; */
+}
+
 .post-header h1 {
   margin-bottom: 0.25rem;
 }
