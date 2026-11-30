@@ -1,5 +1,5 @@
 ---
-layout: page
+layout: default
 title: "about"
 theme: jekyll-theme-dinky
 permalink: /about
