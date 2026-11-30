@@ -14,8 +14,8 @@ I'm planning to make this a scale model kit blog but I havent got any pictures f
 
 <figure class="post-image">
   <img src="{{ '/assets/images/Photo1.jpeg' | relative_url }}"
-       alt="A picture of siu yuk">
-  <figcaption>A caption describing the image.</figcaption>
+       alt="A descriptive alt text">
+  <figcaption>A picture of siu yuk</figcaption>
 </figure>
 
 I dont expect anyone to ever come across this other than myself but maybe I'll clean it up and share it out once I actually have something worth sharing.
