@@ -1,16 +1,16 @@
 ---
 layout: post
-title: "Test Page"
+title: "Preamble"
 categories: blog update
 ---
 
 This is the text description that will be in the index directory
 
-This is the opening paragraph. In Markdown, you separate paragraphs
-with a single blank line, and Jekyll renders each one as a `<p>` tag.
+This page is just a test example for me to try out the blog format
 
-This is the second paragraph. Keep your lines reasonably short in the
-source — wrapping doesn't affect the output, only blank lines do.
+Doing all of this in Github pages is likely horrendously inefficient compared to using some other blog website especially when I'm not overly familiar with github anyways (I dont even know if this line is just going to runoff forever or be properly formatted into a paragraph for example) but whatever. Kind of annoying to update but self inflicted would etc etc.
+
+I'm planning to make this a scale model kit blog but I havent got any pictures for that yet so stare at some of my cooking instead.
 
 <figure class="post-image">
   <img src="{{ '/assets/images/Photo1.jpeg' | relative_url }}"
@@ -18,7 +18,4 @@ source — wrapping doesn't affect the output, only blank lines do.
   <figcaption>A caption describing the image.</figcaption>
 </figure>
 
-After the image, you can start another paragraph. Images placed on
-their own line become block-level and sit between paragraphs naturally.
-
-Another paragraph continues the flow of the post.
+I dont expect anyone to ever come across this other than myself but maybe I'll clean it up and share it out once I actually have something worth sharing.
