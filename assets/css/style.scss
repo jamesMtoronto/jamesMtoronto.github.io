@@ -3,6 +3,24 @@
 
 @import "{{ site.theme }}";
 
+/* Make post titles light, matching the homepage header */
+.post-header h1,
+.post-content h1,
+.post-content h2,
+.post-content h3 {
+  color: #fff;
+}
+
+/* Optional: dim the meta line so the title still stands out */
+.post-meta {
+  color: #ddd;
+}
+
+/* Keep body text dark/readable */
+.post-content p {
+  color: #222;
+}
+
 .post-header h1 {
   margin-bottom: 0.25rem;
 }
