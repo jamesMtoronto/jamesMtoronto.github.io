@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "Preamble"
-categories: blog update
+categories: blog
 ---
 
 This is the text description that will be in the index directory
@@ -19,3 +19,5 @@ I'm planning to make this a scale model kit blog but I havent got any pictures f
 </figure>
 
 I dont expect anyone to ever come across this other than myself but maybe I'll clean it up and share it out once I actually have something worth sharing.
+
+Probably have to give deepseek more credit for writing anything code related on this project over myself. Also choice to use deepseek is purely based on which AI chatbot I remember my login for. Kind of a AI hater so a bit hypocritical but I also use products probably produced in sweatshops or with child labor so theres also that. Not that that makes things any better or justifiable but yeah.
