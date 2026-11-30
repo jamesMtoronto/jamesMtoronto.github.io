@@ -20,13 +20,13 @@ layout: default
   </header>
 
   <div class="post-content">
-  {% assign content_parts = content | split: site.excerpt_separator %}
-  {% if content_parts.size > 1 %}
-    {% assign body_parts = content_parts | slice: 1, content_parts.size %}
-    {{ body_parts | join: "" }}
-  {% else %}
-    {{ content }}
-  {% endif %}
+    {% assign content_parts = content | split: site.excerpt_separator %}
+    {% if content_parts.size > 1 %}
+      {% assign body_parts = content_parts | slice: 1, content_parts.size %}
+      {{ body_parts | join: "" }}
+    {% else %}
+      {{ content }}
+    {% endif %}
   </div>
 
 </article>
