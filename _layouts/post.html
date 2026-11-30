@@ -20,7 +20,12 @@ layout: default
   </header>
 
   <div class="post-content">
-    {{ content }}
+    {% assign content_parts = content | split: site.excerpt_separator %}
+    {% if content_parts.size > 1 %}
+      {{ content_parts | last }}
+    {% else %}
+  {{ content }}
+  {% endif %}
   </div>
 
 </article>
