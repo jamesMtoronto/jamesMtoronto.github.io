@@ -1,9 +1,9 @@
 ---
 layout: post
-title: "First Page"
-date: 2026-11-29 10:00:00 +0000
+title: "Test Page"
 categories: blog update
 ---
+This is the text description that will be in the index directory
 
 This is the opening paragraph. In Markdown, you separate paragraphs
 with a single blank line, and Jekyll renders each one as a `<p>` tag.
